@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+.AppleDouble
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+
+# Streamlit secrets
+.streamlit/secrets.toml

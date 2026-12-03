@@ -1,0 +1,61 @@
+# BDSIM Energy Deposition Visualiser
+
+## Overview
+
+An interactive Python application for visualising energy deposition profiles produced by BDSIM particle transport simulations.
+
+The application uses Streamlit to provide an interface for uploading ROOT files and exploring energy deposition by different particle species.
+
+## Features
+
+- Load BDSIM ROOT files using `pybdsim`.
+- Extract energy deposition histograms for protons, photons and positrons.
+- Project three-dimensional energy deposition histograms onto the x-y plane.
+- Generate interactive scatter plots using Plotly.
+- Explore different visual encodings of energy deposition:
+  - Marker size represents energy deposition; colour represents particle species.
+  - Marker size represents energy deposition; marker shape represents particle species.
+  - Colour represents energy deposition; marker shape represents particle species.
+- Inspect the underlying energy deposition arrays.
+
+## Softwares
+
+- Python
+- BDSIM / pybdsim
+- NumPy
+- Pandas
+- Streamlit
+- Plotly
+
+## Repository contents
+
+- `energy_plot_pilot.py`: Main Streamlit application.
+- `trial_input_file.root`: Example BDSIM ROOT dataset.
+- `requirements.txt`: Python dependencies.
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/steftan23/bdsim-energy-deposition-visualiser.git
+cd bdsim-energy-deposition-visualiser
+```
+
+Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Ensure BDSIM and `pybdsim` are installed and accessible in your Python environment.
+
+## Running the application
+
+Start the application:
+
+```bash
+streamlit run energy_plot_pilot.py
+```
+
+Upload `trial_input_file.root` through the application interface to explore the energy deposition profile.
