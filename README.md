@@ -48,7 +48,7 @@ Install the required dependencies:
 pip install -r requirements.txt
 ```
 
-Ensure BDSIM and `pybdsim` are installed and accessible in your Python environment.
+IMPORTANT: Ensure that BDSIM is also installed and accessible in your Python environment.
 
 ## Running the Application
 
