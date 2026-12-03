@@ -27,7 +27,7 @@ The application uses Streamlit to provide an interface for uploading ROOT files 
 - Streamlit
 - Plotly
 
-## Repository contents
+## Repository Contents
 
 - `energy_plot_pilot.py`: Main Streamlit application.
 - `trial_input_file.root`: Example BDSIM ROOT dataset.
@@ -50,7 +50,7 @@ pip install -r requirements.txt
 
 Ensure BDSIM and `pybdsim` are installed and accessible in your Python environment.
 
-## Running the application
+## Running the Application
 
 Start the application:
 
