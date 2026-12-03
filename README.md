@@ -22,6 +22,7 @@ The application uses Streamlit to provide an interface for uploading ROOT files 
 
 - Python
 - BDSIM / pybdsim
+- ROOT
 - NumPy
 - Pandas
 - Streamlit
@@ -31,7 +32,7 @@ The application uses Streamlit to provide an interface for uploading ROOT files 
 
 - `energy_plot_pilot.py`: Main Streamlit application.
 - `trial_input_file.root`: Example BDSIM ROOT dataset.
-- `requirements.txt`: Python dependencies.
+- `requirements.txt`: Installs Python dependencies. **Note:** BDSIM and ROOT must be installed separately.
 
 ## Installation
 
@@ -48,7 +49,7 @@ Install the required dependencies:
 pip install -r requirements.txt
 ```
 
-IMPORTANT: Ensure that BDSIM and pybdsim are installed and accessible in your Python environment.
+IMPORTANT: Ensure that BDSIM and ROOT are also installed and accessible in your Python environment.
 
 ## Running the Application
 
