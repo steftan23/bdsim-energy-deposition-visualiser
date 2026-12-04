@@ -15,7 +15,7 @@ The application uses Streamlit to provide an interface for uploading ROOT files 
 - Explore different visual encodings of energy deposition:
   - Marker size represents energy deposition; colour represents particle species.
   - Marker size represents energy deposition; marker shape represents particle species.
-  - Colour represents energy deposition; marker shape represents particle species.
+  - Colour value represents energy deposition; marker shape represents particle species.
 - Inspect the underlying energy deposition arrays.
 
 ## Softwares
