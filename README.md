@@ -49,7 +49,12 @@ Install the required dependencies:
 pip install -r requirements.txt
 ```
 
-IMPORTANT: Ensure that BDSIM and ROOT are also installed and accessible in your Python environment.
+**Important:** Ensure that BDSIM and ROOT are also installed and accessible in your Python environment  The easiest way to install BDSIM is via Conda/Mamba. After installing Conda, one can create a dedicated environment for BDSIM/Geant4 and install it via:
+
+```bash
+conda create -n bdsim -c conda-forge bdsim-g4
+conda activate bdsim
+```
 
 ## Running the Application
 
